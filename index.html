@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Data presentation on Persons with Disabilities employment challenges and solutions in India">
+    <title>PWD Employment Data Presentation - Key Facts & Statistics</title>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Title Slide -->
+    <section class="slide slide--title">
+        <div class="container">
+            <div class="title-content">
+                <h1 class="main-title">EMPLOYMENT CHALLENGES</h1>
+                <h2 class="subtitle">For Persons with Disabilities in India</h2>
+                <div class="key-stat">
+                    <div class="stat-number">70%</div>
+                    <div class="stat-label">Unemployment Rate Among PWDs</div>
+                </div>
+                <p class="problem-statement">
+                    Despite government initiatives, PWDs face significant barriers that hinder their employment opportunities
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Population Facts Slide -->
+    <section class="slide">
+        <div class="container">
+            <h2 class="slide-title">Population & Employment Facts</h2>
+            <div class="fact-grid">
+                <div class="fact-card fact-card--large">
+                    <div class="fact-number">2.68 crore</div>
+                    <div class="fact-label">Total PWD Population in India</div>
+                </div>
+                <div class="fact-card fact-card--large">
+                    <div class="fact-number">1.34 crore</div>
+                    <div class="fact-label">Working Age PWDs</div>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">70%</div>
+                    <div class="fact-label">Unemployment Rate</div>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">45%</div>
+                    <div class="fact-label">Report Skill Gaps</div>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">33%</div>
+                    <div class="fact-label">Accessible Public Spaces</div>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">62%</div>
+                    <div class="fact-label">Face Social Stigma</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges Breakdown Slide -->
+    <section class="slide slide--chart">
+        <div class="container">
+            <h2 class="slide-title">Breakdown of Key Challenges</h2>
+            <p class="slide-description">
+                PWDs navigate a complex web of interconnected barriers to employment
+            </p>
+            <div class="chart-wrapper">
+                <div class="chart-container" style="position: relative; height: 400px;">
+                    <canvas id="challengesChart" aria-label="Pie chart showing breakdown of challenges faced by PWDs"></canvas>
+                </div>
+                <div class="chart-legend">
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #1FB8CD;"></span>
+                        <span class="legend-text">Limited Job Opportunities (35%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #FFC185;"></span>
+                        <span class="legend-text">Social Stigma & Hesitation (25%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #B4413C;"></span>
+                        <span class="legend-text">Skill Gap & Training (20%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background: #ECEBD5;"></span>
+                        <span class="legend-text">Daily Accessibility Issues (20%)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Framework Slide -->
+    <section class="slide">
+        <div class="container">
+            <h2 class="slide-title">Integrated Solution Framework</h2>
+            <p class="slide-description">
+                A comprehensive platform addressing all key challenges with measurable outcomes
+            </p>
+            <div class="solutions-grid">
+                <div class="solution-item">
+                    <div class="solution-header">
+                        <h3 class="solution-name">Verified Hiring Portal</h3>
+                        <div class="solution-metric">85% Placement Rate</div>
+                    </div>
+                    <p class="solution-impact">Direct job placement with UDID integration</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-header">
+                        <h3 class="solution-name">Skill Training Programs</h3>
+                        <div class="solution-metric">60% Skill Improvement</div>
+                    </div>
+                    <p class="solution-impact">Targeted training to reduce skill gaps</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-header">
+                        <h3 class="solution-name">On-Demand Assistance</h3>
+                        <div class="solution-metric">24/7 Availability</div>
+                    </div>
+                    <p class="solution-impact">Real-time support for daily challenges</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-header">
+                        <h3 class="solution-name">Community Network</h3>
+                        <div class="solution-metric">90% User Satisfaction</div>
+                    </div>
+                    <p class="solution-impact">Peer support and mentorship</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-header">
+                        <h3 class="solution-name">Government Analytics</h3>
+                        <div class="solution-metric">100% Compliance Monitoring</div>
+                    </div>
+                    <p class="solution-impact">Policy tracking and implementation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Employment Projections Slide -->
+    <section class="slide slide--chart">
+        <div class="container">
+            <h2 class="slide-title">Employment Growth Projections</h2>
+            <p class="slide-description">
+                Platform aims to significantly increase employment rates over 3 years
+            </p>
+            <div class="chart-wrapper">
+                <div class="chart-container" style="position: relative; height: 400px;">
+                    <canvas id="employmentChart" aria-label="Bar chart showing projected employment growth"></canvas>
+                </div>
+                <div class="projection-stats">
+                    <div class="projection-item">
+                        <div class="projection-phase">Phase 1</div>
+                        <div class="projection-users">10,000 Users</div>
+                    </div>
+                    <div class="projection-item">
+                        <div class="projection-phase">Phase 2</div>
+                        <div class="projection-users">1,00,000 Users</div>
+                    </div>
+                    <div class="projection-item">
+                        <div class="projection-phase">Phase 3</div>
+                        <div class="projection-users">10,00,000 Users</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market & Business Model Slide -->
+    <section class="slide">
+        <div class="container">
+            <h2 class="slide-title">Market Opportunity & Business Sustainability</h2>
+            <div class="business-grid">
+                <div class="business-section">
+                    <h3 class="business-title">Market Size</h3>
+                    <div class="market-stats">
+                        <div class="market-item">
+                            <div class="market-label">Total Addressable Market</div>
+                            <div class="market-value">₹50,000 crore</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-label">Serviceable Market</div>
+                            <div class="market-value">₹12,000 crore</div>
+                        </div>
+                        <div class="market-item">
+                            <div class="market-label">Target Market Penetration</div>
+                            <div class="market-value">5%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="business-section">
+                    <h3 class="business-title">Revenue Distribution</h3>
+                    <div class="revenue-breakdown">
+                        <div class="revenue-item">
+                            <span class="revenue-bar" style="width: 40%; background: #1FB8CD;"></span>
+                            <span class="revenue-label">Company Subscriptions (40%)</span>
+                        </div>
+                        <div class="revenue-item">
+                            <span class="revenue-bar" style="width: 30%; background: #FFC185;"></span>
+                            <span class="revenue-label">CSR Partnerships (30%)</span>
+                        </div>
+                        <div class="revenue-item">
+                            <span class="revenue-bar" style="width: 15%; background: #B4413C;"></span>
+                            <span class="revenue-label">Helper Commissions (15%)</span>
+                        </div>
+                        <div class="revenue-item">
+                            <span class="revenue-bar" style="width: 15%; background: #ECEBD5;"></span>
+                            <span class="revenue-label">Government Contracts (15%)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="business-section">
+                    <h3 class="business-title">Investment & ROI</h3>
+                    <div class="investment-stats">
+                        <div class="investment-item">
+                            <div class="investment-label">Phase 1 Investment</div>
+                            <div class="investment-value">₹2 crore</div>
+                        </div>
+                        <div class="investment-item">
+                            <div class="investment-label">Phase 2 Investment</div>
+                            <div class="investment-value">₹15 crore</div>
+                        </div>
+                        <div class="investment-item">
+                            <div class="investment-label">Projected ROI</div>
+                            <div class="investment-value">300%</div>
+                        </div>
+                        <div class="investment-item">
+                            <div class="investment-label">Break-even Period</div>
+                            <div class="investment-value">18 months</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Government Support Slide -->
+    <section class="slide">
+        <div class="container">
+            <h2 class="slide-title">Government Support & Compliance Impact</h2>
+            <div class="government-grid">
+                <div class="gov-stat-card">
+                    <div class="gov-number">15</div>
+                    <div class="gov-label">Existing Government Schemes</div>
+                </div>
+                <div class="gov-stat-card">
+                    <div class="gov-number">₹1,200 crore</div>
+                    <div class="gov-label">Annual Budget Allocation</div>
+                </div>
+                <div class="gov-stat-card">
+                    <div class="gov-number">70%</div>
+                    <div class="gov-label">Current Compliance Gap</div>
+                </div>
+                <div class="gov-stat-card">
+                    <div class="gov-number">80%</div>
+                    <div class="gov-label">Platform Impact on Compliance</div>
+                </div>
+            </div>
+            <div class="compliance-improvement">
+                <h3 class="improvement-title">Platform Benefits for Government</h3>
+                <ul class="benefit-list">
+                    <li class="benefit-item">Real-time tracking of scheme implementation</li>
+                    <li class="benefit-item">Automated subsidy disbursement monitoring</li>
+                    <li class="benefit-item">Data-driven policy recommendations</li>
+                    <li class="benefit-item">Improved transparency and accountability</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Next Steps Slide -->
+    <section class="slide slide--conclusion">
+        <div class="container">
+            <h2 class="slide-title">Vision & Implementation Roadmap</h2>
+            <div class="vision-content">
+                <div class="vision-statement">
+                    <h3 class="vision-title">Our Vision</h3>
+                    <p class="vision-text">
+                        To become India's first complete ecosystem for Persons with Disabilities, 
+                        transforming employment rates from 30% to 85% by 2027
+                    </p>
+                </div>
+                <div class="roadmap">
+                    <div class="roadmap-phase">
+                        <div class="phase-number">1</div>
+                        <div class="phase-content">
+                            <h4 class="phase-title">Pilot Launch (6 months)</h4>
+                            <p class="phase-description">Single metro city deployment with 10,000 users</p>
+                        </div>
+                    </div>
+                    <div class="roadmap-phase">
+                        <div class="phase-number">2</div>
+                        <div class="phase-content">
+                            <h4 class="phase-title">National Expansion (18 months)</h4>
+                            <p class="phase-description">Multi-state rollout with 1,00,000 active users</p>
+                        </div>
+                    </div>
+                    <div class="roadmap-phase">
+                        <div class="phase-number">3</div>
+                        <div class="phase-content">
+                            <h4 class="phase-title">Scale & Impact (36 months)</h4>
+                            <p class="phase-description">Pan-India presence with 10,00,000 empowered PWDs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="impact-projection">
+                    <div class="final-stat">
+                        <div class="final-number">55%</div>
+                        <div class="final-label">Target Employment Rate by Year 3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
